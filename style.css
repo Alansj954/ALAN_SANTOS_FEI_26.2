@@ -65,8 +65,8 @@ nav a{
 
 p{color: var(--azul-petroleo);
     text-align: center;
-    margin-top: 50px;
-    font-size: 20px;
+    margin-top: 60px;
+    font-size: 30px;
 }
 
 body{
@@ -79,8 +79,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 35px;
-
+    gap: 30px;
     padding: 50px 7%;
     background-color: var(--azul-petroleo);
     color: white;
@@ -99,16 +98,16 @@ body{
 
 .imagens-apresentacao {
     flex: 1;
-    display: flex;
-    gap: 15px;
     min-width: 0;
 }
 
 .imagens-apresentacao img {
-    width: calc(50% - 7.5px);
-    height: 300px;
+    width: 100%;
+    height: 350px;
     object-fit: cover;
+    object-position: center;
     border-radius: 12px;
+    display: block;
 }
 
 #descricao {
@@ -121,10 +120,12 @@ body{
 .produtos {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-    max-width: 900px;
+    column-gap: 40px;
+    row-gap: 50px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 15px;
+    padding: 35px 20px;
+    box-sizing: border-box;
 }
 
 .tabela {
@@ -157,12 +158,12 @@ footer {
     justify-content: space-around;
     align-items: flex-start;
     gap: 40px;
-    padding: 30px 7%;
+    padding: 40px 7%;
     background-color: var(--azul-petroleo);
 }
 
 .redes-sociais,
-.formulario-contato {
+.navegacao-rodape {
     width: 50%;
     box-sizing: border-box;
 }
@@ -171,20 +172,106 @@ footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    align-items: center;
+    gap: 15px;
 }
 
-.redes-sociais h2 {
+.redes-sociais h2,
+.navegacao-rodape h2 {
     width: 100%;
     text-align: center;
     color: aliceblue;
-    font-size: 28px;
+    font-size: 24px;
 }
 
 .redes-sociais img {
     width: 35px;
     height: 35px;
     object-fit: contain;
+}
+
+/* LINKS DO RODAPÉ */
+
+.navegacao-rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.navegacao-rodape a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.navegacao-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* SEÇÃO DE CONTATO */
+
+.contato {
+    background-color: #f5f5f5;
+    padding: 50px 20px;
+}
+
+.conteudo-contato {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.conteudo-contato h2 {
+    text-align: center;
+    color: var(--azul-petroleo);
+    font-size: 28px;
+}
+
+.conteudo-contato p {
+    color: var(--azul-petroleo);
+    font-size: 17px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.conteudo-contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.conteudo-contato label {
+    color: var(--azul-petroleo);
+    font-weight: bold;
+}
+
+.conteudo-contato input,
+.conteudo-contato textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.conteudo-contato textarea {
+    resize: vertical;
+}
+
+.conteudo-contato button {
+    background-color: var(--azul-petroleo);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.conteudo-contato button:hover {
+    opacity: 0.85;
 }
 
 /*Cadastro*/
@@ -645,6 +732,7 @@ footer {
 .introducao-loja div {
     color: var(--azul-petroleo);
     line-height: 1.6;
+    font-size: 20px;
 }
 
 /* Grade de produtos */
@@ -726,6 +814,7 @@ footer {
 
 .secao-carrinho {
     margin-top: 55px;
+    margin-bottom: 100px;
 }
 
 .secao-carrinho > h2,
@@ -1969,6 +2058,37 @@ a {
         display: flex;
     }
 }
+
+
+/* Página Sobre Nós */
+
+.pagina-sobre {
+    width: 100%;
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.imagem-sobre {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+    .pagina-sobre {
+        min-height: 450px;
+    }
+
+    .imagem-sobre {
+        min-height: 450px;
+    }
+}
+
 
 /*  Menu hamburguer até 768px  */
 

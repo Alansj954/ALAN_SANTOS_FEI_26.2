@@ -28,12 +28,14 @@
             </label>
 
             <nav class="links">
-                <a href="index.html"><b>Início</b></a>
-                <a href="loja.html"><b>Loja</b></a>
-                <a href="cadastro.html"><b>Cadastre-se</b></a>
-                <a href="login.html"><b>Login</b></a>
-                <a href="perfil.html"><b>Perfil</b></a>
+            <a href="index.html"> <b>Inicio</b> </a>
+            <a href="loja.html"> <b>Loja</b> </a> 
+            <a href="cadastro.html"> <b>Cadastre-se</b> </a>
+            <a href="login.html"> <b>Login</b> </a>
+            <a href="perfil.html"> <b>Perfil</b> </a>
+            <a href="relatorios.html"> <b>Relatorios</b> </a>
             </nav>
+            
         </header>
 
         <hr>
@@ -46,8 +48,6 @@
 
             <div class="imagens-apresentacao">
                 <img src="imagens/1.jpeg" alt="Bre Ramos, guia de turismo">
-
-                <img src="imagens/guia_bre.jpeg" alt="guia bre">
             </div>
         </section>
 
@@ -69,6 +69,20 @@
             </div>
 
              <div class="tabela"> 
+                <h2> Centro historico </h2>
+                <img src="imagens/centro_historico.jpeg" alt="">
+                <p class="preco">R$ 120,00</p>
+                <button class="btn-carrinho">Adicionar ao carrinho</button>               
+            </div>
+
+            <div class="tabela"> 
+                <h2> Lagoinha do leste </h2>
+                <img src="imagens/lagoinha.jpeg" alt="">
+                <p class="preco">R$ 120,00</p>
+                <button class="btn-carrinho">Adicionar ao carrinho</button>
+            </div>
+
+            <div class="tabela"> 
                 <h2> Lagoinha do leste </h2>
                 <img src="imagens/lagoinha.jpeg" alt="">
                 <p class="preco">R$ 120,00</p>
@@ -88,8 +102,22 @@
                 <p class="preco">R$ 120,00</p>
                 <button class="btn-carrinho">Adicionar ao carrinho</button>
             </div>
-            
+
              <div class="tabela"> 
+                <h2> St. de Liscoa e Sambaqui </h2>
+                <img src="imagens/st_antonio.jpeg" alt="">
+                <p class="preco">R$ 120,00</p>
+                <button class="btn-carrinho">Adicionar ao carrinho</button>
+            </div>
+            
+            <div class="tabela"> 
+                <h2> Lagoa e Cst da Lagoa </h2>
+                <img src="imagens/lagoa_e_costa.jpeg" alt="">
+                <p class="preco">R$ 120,00</p>
+                <button class="btn-carrinho">Adicionar ao carrinho</button>  
+            </div>
+
+            <div class="tabela"> 
                 <h2> Lagoa e Cst da Lagoa </h2>
                 <img src="imagens/lagoa_e_costa.jpeg" alt="">
                 <p class="preco">R$ 120,00</p>
@@ -97,39 +125,61 @@
             </div>
 
         </section>
+        <!-- SEÇÃO DE CONTATO -->
+
+        <section class="contato">
+
+            <div class="conteudo-contato">
+            
+                <h2>Entre em contato</h2>
+            
+                <form action="#" method="post">
+                
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome"
+                    placeholder="Seu nome" required>
+                
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="Seu e-mail" required>
+                
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem"
+                    placeholder="Escreva sua mensagem"
+                    rows="4" required></textarea>
+                
+                    <button type="submit">Enviar mensagem</button>
+                
+                </form>
+            
+            </div>
+
+        </section>
 
         
         <footer>
+
+            <!-- REDES SOCIAIS -->
             <div class="redes-sociais">
                 <h2>Redes sociais</h2>
-
                 <a href="https://www.instagram.com/guia.bre/" target="_blank">
-                <img src="imagens/instagram.png" alt="Instagram">
+                    <img src="imagens/instagram.png" alt="Instagram">
                 </a>
 
                 <a href="https://api.whatsapp.com/send/?phone=5548996383214&text&type=phone_number&app_absent=0" target="_blank">
-                <img src="imagens/whatsapp.png" alt="WhatsApp">
+                    <img src="imagens/whatsapp.png" alt="WhatsApp">
                 </a>
             </div>
 
-            <div class="formulario-contato">
-                <h2>Entre em contato</h2>
+            <!-- LINKS DE NAVEGAÇÃO -->
+            <div class="navegacao-rodape">
+                <h2>Navegação</h2>
 
-                <form action="#" method="post">
-                    <label for="nome">Nome</label>
-                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email"
-                   placeholder="Seu e-mail" required>
-
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem"
-                      placeholder="Escreva sua mensagem"
-                      rows="4" required></textarea>
-
-                    <button type="submit">Enviar mensagem</button>
-                </form>
+                <a href="index.html">Início</a>
+                <a href="loja.html">Loja</a>
+                <a href="cadastro.html">Cadastre-se</a>
+                <a href="login.html">Login</a>
+                <a href="perfil.html">Perfil</a>
             </div>
 
         </footer>

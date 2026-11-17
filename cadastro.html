@@ -32,11 +32,12 @@
         </label>
 
         <nav class="links">
-            <a href="index.html"> <b>Inicio</b> </a> 
-            <a href="loja.html"> <b>Loja</b> </a>
+            <a href="index.html"> <b>Inicio</b> </a>
+            <a href="loja.html"> <b>Loja</b> </a> 
             <a href="cadastro.html"> <b>Cadastre-se</b> </a>
             <a href="login.html"> <b>Login</b> </a>
             <a href="perfil.html"> <b>Perfil</b> </a>
+            <a href="relatorios.html"> <b>Relatorios</b> </a>            
         </nav>
     </header>
 
@@ -61,6 +62,18 @@
                         placeholder="Digite seu nome completo"
                         autocomplete="name"
                         minlength="3"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(48) 99999-9999"
+                        autocomplete="tel"
+                        inputmode="tel"
                         required>
                 </div>
 
@@ -119,42 +132,35 @@
 
             <div class="voltar-inicio">
                 Já tem uma conta?
-                <a href="index.html">Voltar ao início</a>
+                <a href="login.html">Fazer login</a>
             </div>
 
         </section>
     </main>
+
     <footer>
+
+            <!-- REDES SOCIAIS -->
             <div class="redes-sociais">
                 <h2>Redes sociais</h2>
-
                 <a href="https://www.instagram.com/guia.bre/" target="_blank">
-                <img src="imagens/instagram.png" alt="Instagram">
+                    <img src="imagens/instagram.png" alt="Instagram">
                 </a>
 
                 <a href="https://api.whatsapp.com/send/?phone=5548996383214&text&type=phone_number&app_absent=0" target="_blank">
-                <img src="imagens/whatsapp.png" alt="WhatsApp">
+                    <img src="imagens/whatsapp.png" alt="WhatsApp">
                 </a>
             </div>
 
-            <div class="formulario-contato">
-                <h2>Entre em contato</h2>
+            <!-- LINKS DE NAVEGAÇÃO -->
+            <div class="navegacao-rodape">
+                <h2>Navegação</h2>
 
-                <form action="#" method="post">
-                    <label for="nome-contato">Nome</label>
-                    <input type="text" id="nome-contato" name="nome" placeholder="Seu nome" required>
-
-                    <label for="email-contato">E-mail</label>
-                    <input type="email" id="email-contato" name="email"
-                   placeholder="Seu e-mail" required>
-
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem"
-                      placeholder="Escreva sua mensagem"
-                      rows="4" required></textarea>
-
-                    <button type="submit">Enviar mensagem</button>
-                </form>
+                <a href="index.html">Início</a>
+                <a href="loja.html">Loja</a>
+                <a href="cadastro.html">Cadastre-se</a>
+                <a href="login.html">Login</a>
+                <a href="perfil.html">Perfil</a>
             </div>
 
         </footer>
