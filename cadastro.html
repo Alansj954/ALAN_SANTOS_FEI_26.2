@@ -33,11 +33,11 @@
 
         <nav class="links">
             <a href="index.html"> <b>Inicio</b> </a>
-            <a href="loja.html"> <b>Loja</b> </a> 
-            <a href="cadastro.html"> <b>Cadastre-se</b> </a>
-            <a href="login.html"> <b>Login</b> </a>
+            <a href="loja.html"> <b>Carrinho</b> </a>
+            <a href="sobre_nos.html"><b>Sobre</b></a>
+            <a href="login.html"> <b>Entrar</b> </a>
+            <a href="cadastro.html"> <b>Cadastro</b> </a>
             <a href="perfil.html"> <b>Perfil</b> </a>
-            <a href="relatorios.html"> <b>Relatorios</b> </a>            
         </nav>
     </header>
 
@@ -71,9 +71,9 @@
                         type="tel"
                         id="telefone"
                         name="telefone"
-                        placeholder="(48) 99999-9999"
-                        autocomplete="tel"
-                        inputmode="tel"
+                        placeholder="48999999999"
+                        inputmode="numeric"
+                        maxlength="11"
                         required>
                 </div>
 
@@ -112,6 +112,10 @@
                         autocomplete="new-password"
                         minlength="8"
                         required>
+                </div>
+
+                <div id="forca-senha" class="forca-senha" aria-live="polite">
+                    Senha: não informada 
                 </div>
 
                 <div class="campo">
@@ -155,16 +159,18 @@
             <!-- LINKS DE NAVEGAÇÃO -->
             <div class="navegacao-rodape">
                 <h2>Navegação</h2>
-
                 <a href="index.html">Início</a>
-                <a href="loja.html">Loja</a>
-                <a href="cadastro.html">Cadastre-se</a>
-                <a href="login.html">Login</a>
+                <a href="loja.html">Carrinho</a>
+                <a href="sobre_nos.html"><b>Sobre</b></a>
+                <a href="login.html">Entrar</a>
+                <a href="cadastro.html">Cadastro</a>
                 <a href="perfil.html">Perfil</a>
             </div>
 
         </footer>
+        
 
+    <script type="module" src="js/cadastro.js"></script>
 </body>
 
 
