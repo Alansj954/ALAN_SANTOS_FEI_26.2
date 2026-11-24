@@ -29,13 +29,13 @@
             <span></span>
         </label>
 
-        <nav class="links">
+       <nav class="links">
             <a href="index.html"> <b>Inicio</b> </a>
-            <a href="loja.html"> <b>Loja</b> </a> 
-            <a href="cadastro.html"> <b>Cadastre-se</b> </a>
-            <a href="login.html"> <b>Login</b> </a>
+            <a href="loja.html"> <b>Carrinho</b> </a>
+            <a href="sobre_nos.html"><b>Sobre</b></a>
+            <a href="login.html"> <b>Entrar</b> </a>
+            <a href="cadastro.html"> <b>Cadastro</b> </a>
             <a href="perfil.html"> <b>Perfil</b> </a>
-            <a href="relatorios.html"> <b>Relatorios</b> </a>           
         </nav>
     </header>
 
@@ -81,7 +81,8 @@
             <h2>Compra finalizada com sucesso!</h2>
             <div>Obrigado por escolher a Guia Bre.</div>
             <div>Seu número de pedido é:</div>
-            <strong>CP001</strong>
+            <strong></strong>
+            <div id="resumo-compra" aria-live="polite"></div>
             <div>Esta é uma confirmação demonstrativa.</div>
         </section>
 
@@ -95,126 +96,6 @@
         </section>
         
         <section class="grade-produtos" id="grade-produtos">
-            <article class="produto" data-nome="Praias de Florianópolis"
-                data-categoria="praias" data-preco="120">
-                <img src="imagens/sul_da_ilha.jpeg" alt="Praias de Florianópolis">
-                <div class="conteudo-produto">
-                    <h2>Praias de Florianópolis</h2>
-                    <div>Conheça as belas praias da ilha.</div>
-                    <div class="preco-loja">R$ 120,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p1">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Praias de Florianópolis"
-                data-categoria="praias" data-preco="120">
-                <img src="imagens/sul_da_ilha.jpeg" alt="Praias de Florianópolis">
-                <div class="conteudo-produto">
-                    <h2>Praias de Florianópolis</h2>
-                    <div>Conheça as belas praias da ilha.</div>
-                    <div class="preco-loja">R$ 120,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p1">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Centro histórico"
-                data-categoria="cultura" data-preco="100">
-                <img src="imagens/centro_historico.jpeg" alt="centro histórico de florianopolis">
-                <div class="conteudo-produto">
-                    <h2>Centro histórico</h2>
-                    <div>Descubra a história e a cultura local.</div>
-                    <div class="preco-loja">R$ 100,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p2">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Centro histórico"
-                data-categoria="cultura" data-preco="100">
-                <img src="imagens/centro_historico.jpeg" alt="centro histórico de florianopolis">
-                <div class="conteudo-produto">
-                    <h2>Centro histórico</h2>
-                    <div>Descubra a história e a cultura local.</div>
-                    <div class="preco-loja">R$ 100,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p2">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Trilhas e natureza"
-                data-categoria="natureza" data-preco="150">
-                <img src="imagens/lagoinha.jpeg" alt="trilha lagoinha do leste">
-                <div class="conteudo-produto">
-                    <h2>Trilhas e natureza</h2>
-                    <div>Explore paisagens naturais da região.</div>
-                    <div class="preco-loja">R$ 150,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p3">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-             <article class="produto" data-nome="Trilhas e natureza"
-                data-categoria="natureza" data-preco="150">
-                <img src="imagens/lagoinha.jpeg" alt="trilha lagoinha do leste">
-                <div class="conteudo-produto">
-                    <h2>Trilhas e natureza</h2>
-                    <div>Explore paisagens naturais da região.</div>
-                    <div class="preco-loja">R$ 150,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p3">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Passeio panorâmico"
-                data-categoria="natureza" data-preco="180">
-                <img src="imagens/lagoa_e_costa.jpeg" alt="Lagoa da conceiçao">
-                <div class="conteudo-produto">
-                    <h2>Passeio panorâmico</h2>
-                    <div>Admire as paisagens da Grande Florianópolis.</div>
-                    <div class="preco-loja">R$ 180,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p4">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Passeio panorâmico"
-                data-categoria="natureza" data-preco="180">
-                <img src="imagens/lagoa_e_costa.jpeg" alt="Lagoa da conceiçao">
-                <div class="conteudo-produto">
-                    <h2>Passeio panorâmico</h2>
-                    <div>Admire as paisagens da Grande Florianópolis.</div>
-                    <div class="preco-loja">R$ 180,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p4">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Cultura açoriana"
-                data-categoria="cultura" data-preco="120">
-                <img src="imagens/st_antonio.jpeg" alt="Santo antonio de Lisboa">
-                <div class="conteudo-produto">
-                    <h2>Cultura açoriana</h2>
-                    <div>Conheça as tradições da região.</div>
-                    <div class="preco-loja">R$ 120,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p5">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
-            <article class="produto" data-nome="Roteiro de praias e mirantes"
-                data-categoria="praias" data-preco="200">
-                <img src="imagens/praia_do_forte.jpeg" alt="Praia do forte">
-                <div class="conteudo-produto">
-                    <h2>Praias e mirantes</h2>
-                    <div>Um roteiro por vistas inesquecíveis.</div>
-                    <div class="preco-loja">R$ 200,00</div>
-                    <button type="button" class="adicionar-carrinho"
-                        data-id="p6">Adicionar ao carrinho</button>
-                </div>
-            </article>
-
         </section>
 
         <div id="nenhum-produto" hidden>
@@ -240,15 +121,16 @@
             <!-- LINKS DE NAVEGAÇÃO -->
             <div class="navegacao-rodape">
                 <h2>Navegação</h2>
-
                 <a href="index.html">Início</a>
-                <a href="loja.html">Loja</a>
-                <a href="cadastro.html">Cadastre-se</a>
-                <a href="login.html">Login</a>
+                <a href="loja.html">Carrinho</a>
+                <a href="sobre_nos.html"><b>Sobre</b></a>
+                <a href="login.html">Entrar</a>
+                <a href="cadastro.html">Cadastro</a>
                 <a href="perfil.html">Perfil</a>
             </div>
 
         </footer>
 
+    <script type="module" src="js/loja.js"></script>
 </body>
 </html>
