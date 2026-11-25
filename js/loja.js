@@ -53,5 +53,37 @@ $("#categoria").onchange = filtrar;
 $("#ordem").onchange = filtrar;
 $("#minimo").oninput = filtrar;
 $("#maximo").oninput = filtrar;
+const itens = () =>
+  ler(chaveCarrinho()).map((i) => ({
+    ...produtos.find((p) => p.id === i.id),
+    qtd: i.qtd,
+  }));
+function carrinho() {
+  const tbody = $("#itens-carrinho");
+  tbody.innerHTML = "";
+  for (const i of itens()) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${i.nome}</td><td><button data-d="-1">−</button> ${i.qtd} <button data-d="1">+</button></td><td>${moeda(i.preco)}</td><td>${moeda(i.preco * i.qtd)}</td><td><button data-d="0">Remover</button></td>`;
+    for (const b of tr.querySelectorAll("button"))
+      b.onclick = () => {
+        let c = ler(chaveCarrinho());
+        const x = c.find((x) => x.id === i.id);
+        const d = Number(b.dataset.d);
+        if (d === 1 && x.qtd >= estoque(i)) return aviso("Limite de estoque.");
+        x.qtd = d === 0 ? 0 : x.qtd + d;
+        salvar(
+          chaveCarrinho(),
+          c.filter((x) => x.qtd > 0),
+        );
+        carrinho();
+      };
+    tbody.append(tr);
+  }
+  $("#total-carrinho").textContent = moeda(itens().reduce((s, i) => s + i.preco * i.qtd, 0));
+  $("#finalizar-compra").disabled = !itens().length;
+  badge();
+}
+document.addEventListener("carrinho", carrinho);
+carrinho();
 
 filtrar();
