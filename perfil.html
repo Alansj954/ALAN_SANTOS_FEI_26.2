@@ -32,11 +32,11 @@
 
         <nav class="links">
             <a href="index.html"> <b>Inicio</b> </a>
-            <a href="loja.html"> <b>Loja</b> </a> 
-            <a href="cadastro.html"> <b>Cadastre-se</b> </a>
-            <a href="login.html"> <b>Login</b> </a>
+            <a href="loja.html"> <b>Carrinho</b> </a>
+            <a href="sobre_nos.html"><b>Sobre</b></a>
+            <a href="login.html"> <b>Entrar</b> </a>
+            <a href="cadastro.html"> <b>Cadastro</b> </a>
             <a href="perfil.html"> <b>Perfil</b> </a>
-            <a href="relatorios.html"> <b>Relatorios</b> </a>    
         </nav>
     </header>
 
@@ -136,6 +136,7 @@
 
 
                 <div class="botoes-perfil">
+                    <div id="forca-senha" class="forca-senha" aria-live="polite"></div>
                     <button type="submit">Salvar alterações</button>
                     <a href="index.html" class="botao-voltar">Voltar ao início</a>
                 </div>
@@ -160,31 +161,7 @@
                         </tr>
                     </thead>
 
-                    <tbody> <!--Dados ficticios apenas para ter uma melhor ilustração-->
-                        <tr>
-                            <td>#001</td>
-                            <td>Praias de Florianópolis</td>
-                            <td>10/10/2026</td>
-                            <td>R$ 120,00</td>
-                            <td><span class="status-concluido">Concluído</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>#002</td>
-                            <td>Centro histórico</td>
-                            <td>15/10/2026</td>
-                            <td>R$ 120,00</td>
-                            <td><span class="status-pendente">Pendente</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>#003</td>
-                            <td>Passeio panorâmico</td>
-                            <td>20/10/2026</td>
-                            <td>R$ 120,00</td>
-                            <td><span class="status-concluido">Concluído</span></td>
-                        </tr>
-                    </tbody>
+                    <tbody></tbody>
                 </table>
             </div>
 
@@ -208,15 +185,17 @@
         <div class="navegacao-rodape">
             <h2>Navegação</h2>
             <a href="index.html">Início</a>
-            <a href="loja.html">Loja</a>
-            <a href="cadastro.html">Cadastre-se</a>
-            <a href="login.html">Login</a>
+            <a href="loja.html">Carrinho</a>
+            <a href="sobre_nos.html"><b>Sobre</b></a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro.html">Cadastro</a>
             <a href="perfil.html">Perfil</a>
         </div>
 
     </footer>
 
 
+    <script type="module" src="js/perfil.js"></script>
 </body>
 
 </html>
